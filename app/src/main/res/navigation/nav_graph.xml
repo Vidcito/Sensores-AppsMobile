@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/welcomeFragment">
+
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.example.sensores.WelcomeFragment"
+        android:label="@string/label_inicio"
+        tools:layout="@layout/fragment_welcome">
+        <action
+            android:id="@+id/action_welcome_to_selection"
+            app:destination="@id/selectionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/selectionFragment"
+        android:name="com.example.sensores.SelectionFragment"
+        android:label="@string/label_seleccion"
+        tools:layout="@layout/fragment_selection">
+        <action
+            android:id="@+id/action_selection_to_fall"
+            app:destination="@id/fallDetectorFragment" />
+        <action
+            android:id="@+id/action_selection_to_power"
+            app:destination="@id/powerSaveFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fallDetectorFragment"
+        android:name="com.example.sensores.FallDetectorFragment"
+        android:label="@string/label_caidas"
+        tools:layout="@layout/fragment_fall_detector" />
+    <fragment
+        android:id="@+id/powerSaveFragment"
+        android:name="com.example.sensores.PowerSaveFragment"
+        android:label="@string/label_ahorro"
+        tools:layout="@layout/fragment_power_save" />
+</navigation>

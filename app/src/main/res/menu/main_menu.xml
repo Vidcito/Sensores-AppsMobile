@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_inicio"
+        android:icon="@drawable/ic_home"
+        android:title="@string/menu_inicio"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_oscuro"
+        android:checkable="true"
+        android:title="@string/menu_oscuro"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_acerca"
+        android:title="@string/menu_acerca"
+        app:showAsAction="never" />
+</menu>

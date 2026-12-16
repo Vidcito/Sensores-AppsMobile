@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Sensores</string>
+    <string name="tarea_titulo">Tarea: Sensores</string>
+    <string name="tarea_sub">Aplicaciones Móviles · EPN</string>
+    <string name="integrantes">Joseph Jiménez\nDavid Puga</string>
+    <string name="btn_continuar">Continuar</string>
+
+    <string name="label_inicio">Inicio</string>
+    <string name="label_seleccion">Elige un sensor</string>
+    <string name="label_caidas">Detector de caídas</string>
+
+    <string name="seleccion_titulo">¿Qué sensor quieres probar?</string>
+    <string name="seleccion_ayuda">Toca una tarjeta para abrir la app.</string>
+    <string name="lit_a">a) Acelerómetro</string>
+    <string name="lit_a_app">Detector de caídas</string>
+    <string name="lit_b">b) Proximidad</string>
+    <string name="lit_c">c) Giroscopio</string>
+    <string name="en_desarrollo">En desarrollo</string>
+    <string name="msg_en_desarrollo">Este módulo aún está en desarrollo.</string>
+
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_oscuro">Modo oscuro</string>
+    <string name="menu_acerca">Acerca de</string>
+    <string name="acerca_texto">Tarea · Sensores\nJoseph Jiménez y David Puga\nCada módulo usa un sensor distinto del dispositivo.</string>
+    <string name="cerrar">Cerrar</string>
+
+    <string name="fall_sub">Detecta caída libre seguida de impacto</string>
+    <string name="fall_lecturas">Lecturas en vivo</string>
+    <string name="fall_magnitud">Magnitud total (m/s²)</string>
+    <string name="eje_x">X</string>
+    <string name="eje_y">Y</string>
+    <string name="eje_z">Z</string>
+    <string name="estado_inactivo">Monitoreo inactivo</string>
+    <string name="estado_activo">Monitoreando…</string>
+    <string name="switch_monitoreo">Activar detección de caídas</string>
+    <string name="valor_x">X: %1$.2f</string>
+    <string name="valor_y">Y: %1$.2f</string>
+    <string name="valor_z">Z: %1$.2f</string>
+    <string name="valor_mag">Magnitud: %1$.2f m/s²</string>
+    <string name="btn_simular">Simular caída (prueba)</string>
+
+
+    <string name="label_ahorro">Modo ahorro de energía</string>
+    <string name="lit_b_app">Modo ahorro de energía</string>
+    <string name="ahorro_inactivo">Modo ahorro desactivado</string>
+    <string name="ahorro_libre">Pantalla descubierta</string>
+    <string name="ahorro_cubierta">Pantalla cubierta</string>
+    <string name="ahorro_switch">Activar modo ahorro</string>
+    <string name="ahorro_distancia">Distancia: %1$.1f cm</string>
+    <string name="ahorro_sin_sensor">Este dispositivo no tiene sensor de proximidad.</string>
+    <string name="ahorro_ayuda">Cubre la parte superior de la pantalla con la mano para probar.</string>
+
+    <string name="chip_listo">Listo</string>
+    <string name="lit_c_app">Por definir</string>
+</resources>
