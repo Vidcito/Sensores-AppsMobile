@@ -4,7 +4,6 @@ import android.os.Bundle
 import android.view.View
 import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController
-import com.google.android.material.snackbar.Snackbar
 
 class SelectionFragment : Fragment(R.layout.fragment_selection) {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -15,7 +14,7 @@ class SelectionFragment : Fragment(R.layout.fragment_selection) {
             findNavController().navigate(R.id.action_selection_to_power)
         }
         view.findViewById<View>(R.id.cardC).setOnClickListener {
-            Snackbar.make(view, R.string.msg_en_desarrollo, Snackbar.LENGTH_SHORT).show()
+            findNavController().navigate(R.id.action_selection_to_maze)
         }
 
         // Entrada escalonada de las tarjetas

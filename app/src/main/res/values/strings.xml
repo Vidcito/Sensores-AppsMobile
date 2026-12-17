@@ -51,5 +51,15 @@
     <string name="ahorro_ayuda">Cubre la parte superior de la pantalla con la mano para probar.</string>
 
     <string name="chip_listo">Listo</string>
-    <string name="lit_c_app">Por definir</string>
+    <string name="lit_c_app">Laberinto de canica</string>
+    <string name="label_laberinto">Laberinto de canica</string>
+    <string name="maze_sub">Inclina el dispositivo para guiar la canica a la meta</string>
+    <string name="maze_inactivo">Juego en pausa</string>
+    <string name="maze_activo">¡Inclina para rodar!</string>
+    <string name="maze_switch">Activar giroscopio</string>
+    <string name="maze_sin_sensor">Este dispositivo no cuenta con giroscopio.</string>
+    <string name="maze_reiniciar">Reiniciar canica</string>
+    <string name="maze_ganaste">¡Felicidades! Llegaste a la meta 🏁</string>
+    <string name="maze_trampa">¡Caíste en una trampa! Reintentando…</string>
+    <string name="maze_lecturas">Velocidad angular (rad/s)</string>
 </resources>

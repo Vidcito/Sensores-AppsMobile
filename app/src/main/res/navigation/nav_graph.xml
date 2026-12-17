@@ -26,6 +26,9 @@
         <action
             android:id="@+id/action_selection_to_power"
             app:destination="@id/powerSaveFragment" />
+        <action
+            android:id="@+id/action_selection_to_maze"
+            app:destination="@id/mazeFragment" />
     </fragment>
 
     <fragment
@@ -38,4 +41,9 @@
         android:name="com.example.sensores.PowerSaveFragment"
         android:label="@string/label_ahorro"
         tools:layout="@layout/fragment_power_save" />
+    <fragment
+        android:id="@+id/mazeFragment"
+        android:name="com.example.sensores.MazeFragment"
+        android:label="@string/label_laberinto"
+        tools:layout="@layout/fragment_maze" />
 </navigation>
