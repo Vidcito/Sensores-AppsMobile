@@ -38,7 +38,13 @@
     <string name="valor_z">Z: %1$.2f</string>
     <string name="valor_mag">Magnitud: %1$.2f m/s²</string>
     <string name="btn_simular">Simular caída (prueba)</string>
-
+    <string name="fall_sin_sensor">Este dispositivo no tiene acelerómetro.</string>
+    <string name="estado_caida">¡Caída detectada!</string>
+    <string name="alerta_titulo">¿Te caíste?</string>
+    <string name="alerta_msg">Se enviará una alerta en %1$d s si no respondes.</string>
+    <string name="alerta_ok">Estoy bien</string>
+    <string name="alerta_enviada">Alerta enviada a tu contacto de emergencia (simulación).</string>
+    <string name="entendido">Entendido</string>
 
     <string name="label_ahorro">Modo ahorro de energía</string>
     <string name="lit_b_app">Modo ahorro de energía</string>
@@ -49,6 +55,7 @@
     <string name="ahorro_distancia">Distancia: %1$.1f cm</string>
     <string name="ahorro_sin_sensor">Este dispositivo no tiene sensor de proximidad.</string>
     <string name="ahorro_ayuda">Cubre la parte superior de la pantalla con la mano para probar.</string>
+    <string name="ahorro_overlay">Modo ahorro activo\nToca para salir</string>
 
     <string name="chip_listo">Listo</string>
     <string name="lit_c_app">Laberinto de canica</string>
