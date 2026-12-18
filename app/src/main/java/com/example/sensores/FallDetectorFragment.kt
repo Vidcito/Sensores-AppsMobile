@@ -25,7 +25,6 @@ class FallDetectorFragment : Fragment(R.layout.fragment_fall_detector), SensorEv
 
     private var sensorManager: SensorManager? = null
     private var accel: Sensor? = null
-
     private lateinit var hero: View
     private lateinit var tvIcono: TextView
     private lateinit var tvEstado: TextView
@@ -35,7 +34,6 @@ class FallDetectorFragment : Fragment(R.layout.fragment_fall_detector), SensorEv
     private lateinit var tvMag: TextView
     private lateinit var tvPicos: TextView
     private lateinit var switchMonitoreo: SwitchMaterial
-
     private val detector = FallDetectorLogic { mostrarAlerta() }
     private var dialogo: AlertDialog? = null
     private var cuenta: CountDownTimer? = null
@@ -99,7 +97,7 @@ class FallDetectorFragment : Fragment(R.layout.fragment_fall_detector), SensorEv
     }
 
     private fun registrar() {
-        sensorManager?.registerListener(this, accel, SensorManager.SENSOR_DELAY_FASTEST)
+        sensorManager?.registerListener(this, accel, 10_000)
     }
 
     private fun detener() {
