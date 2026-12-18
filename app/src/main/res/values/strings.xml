@@ -45,6 +45,7 @@
     <string name="alerta_ok">Estoy bien</string>
     <string name="alerta_enviada">Alerta enviada a tu contacto de emergencia (simulación).</string>
     <string name="entendido">Entendido</string>
+    <string name="fall_picos">Mín: %1$.1f · Máx: %2$.1f (desde que activaste)</string>
 
     <string name="label_ahorro">Modo ahorro de energía</string>
     <string name="lit_b_app">Modo ahorro de energía</string>

@@ -3,10 +3,10 @@ package com.example.sensores
 import kotlin.math.sqrt
 
 class FallDetectorLogic(
-    private val freeFallThreshold: Float = 3f,
-    private val impactThreshold: Float = 20f,
-    private val minFreeFallMs: Long = 60,
-    private val impactWindowMs: Long = 1000,
+    private val freeFallThreshold: Float = 4f,
+    private val impactThreshold: Float = 13f,
+    private val minFreeFallMs: Long = 40,
+    private val impactWindowMs: Long = 1500,
     private val cooldownMs: Long = 5000,
     private val onFall: () -> Unit
 ) {

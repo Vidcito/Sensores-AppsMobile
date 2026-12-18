@@ -48,6 +48,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
+                        android:gravity="center"
                         android:text="@string/estado_inactivo"
                         android:textColor="@android:color/white"
                         android:textSize="24sp"
@@ -57,6 +58,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
+                        android:gravity="center"
                         android:text="@string/fall_sub"
                         android:textColor="#CCFFFFFF"
                         android:textSize="14sp" />
@@ -114,12 +116,14 @@
                             android:layout_weight="1"
                             android:gravity="center"
                             android:orientation="vertical">
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="@string/eje_x"
                                 android:textColor="?attr/colorPrimary"
                                 android:textStyle="bold" />
+
                             <TextView
                                 android:id="@+id/tvX"
                                 android:layout_width="wrap_content"
@@ -134,12 +138,14 @@
                             android:layout_weight="1"
                             android:gravity="center"
                             android:orientation="vertical">
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="@string/eje_y"
                                 android:textColor="?attr/colorPrimary"
                                 android:textStyle="bold" />
+
                             <TextView
                                 android:id="@+id/tvY"
                                 android:layout_width="wrap_content"
@@ -154,12 +160,14 @@
                             android:layout_weight="1"
                             android:gravity="center"
                             android:orientation="vertical">
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="@string/eje_z"
                                 android:textColor="?attr/colorPrimary"
                                 android:textStyle="bold" />
+
                             <TextView
                                 android:id="@+id/tvZ"
                                 android:layout_width="wrap_content"
@@ -189,6 +197,14 @@
                         android:text="0.00"
                         android:textSize="36sp"
                         android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvPicos"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/fall_picos"
+                        android:textAppearance="?attr/textAppearanceBodyMedium" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
